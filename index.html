@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOL 周报原始数据 — 2026-03-22</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8f9fa; color: #333; padding: 20px; }
+  h1 { font-size: 1.5em; margin-bottom: 4px; }
+  .meta { color: #666; margin-bottom: 16px; font-size: 0.9em; }
+  .controls { display: flex; gap: 12px; margin-bottom: 16px; align-items: center; flex-wrap: wrap; }
+  #search { padding: 8px 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 14px; width: 300px; }
+  .stats { background: #fff; border-radius: 8px; padding: 12px 16px; display: flex; gap: 24px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); font-size: 0.9em; flex-wrap: wrap; }
+  .stat-item { text-align: center; }
+  .stat-num { font-size: 1.4em; font-weight: 700; color: #1a73e8; }
+  .stat-label { color: #666; font-size: 0.85em; }
+  .table-wrap { overflow-x: auto; background: #fff; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #f1f3f5; padding: 10px 8px; text-align: left; cursor: pointer; user-select: none; white-space: nowrap; position: sticky; top: 0; }
+  th:hover { background: #e2e6ea; }
+  th .arrow { font-size: 10px; margin-left: 4px; opacity: 0.4; }
+  th.sorted .arrow { opacity: 1; }
+  td { padding: 8px; border-top: 1px solid #eee; vertical-align: top; }
+  tr:hover { background: #f8f9ff; }
+  .text-cell { max-width: 400px; line-height: 1.4; }
+  a { color: #1a73e8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .hidden { display: none; }
+  @media (max-width: 768px) { #search { width: 100%; } }
+</style>
+</head>
+<body>
+<h1>📊 硅谷大佬们这周说了什么 — 原始数据</h1>
+<div class="meta">覆盖 2026-03-22 前一周 | 共 121 条帖子 | 来自 30 个 KOL</div>
+
+<div class="stats">
+  <div class="stat-item"><div class="stat-num">121</div><div class="stat-label">总帖子数</div></div>
+  <div class="stat-item"><div class="stat-num">30</div><div class="stat-label">活跃 KOL</div></div>
+  <div class="stat-item"><div class="stat-num">36.2M</div><div class="stat-label">总浏览量</div></div>
+  <div class="stat-item"><div class="stat-num">226.0K</div><div class="stat-label">总赞数</div></div>
+</div>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="🔍 搜索 KOL、关键词...">
+</div>
+
+<div class="table-wrap">
+<table id="data-table">
+<thead><tr>
+  <th data-col="0" data-type="num"># <span class="arrow">▲</span></th>
+  <th data-col="1" data-type="text">KOL <span class="arrow">▲</span></th>
+  <th data-col="2" data-type="text">日期 <span class="arrow">▲</span></th>
+  <th data-col="3" data-type="text">内容 <span class="arrow">▲</span></th>
+  <th data-col="4" data-type="num">❤️ 赞 <span class="arrow">▲</span></th>
+  <th data-col="5" data-type="num">🔁 转发 <span class="arrow">▲</span></th>
+  <th data-col="6" data-type="num">👁 浏览 <span class="arrow">▲</span></th>
+  <th data-col="7" data-type="num">🔖 书签 <span class="arrow">▲</span></th>
+  <th data-col="8" data-type="text">RT</th>
+  <th data-col="9" data-type="text">链接</th>
+</tr></thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td><strong>Andrej Karpathy</strong><br><a href="https://x.com/karpathy" target="_blank">@karpathy</a></td>
+  <td>2023-01-24</td>
+  <td class="text-cell">The hottest new programming language is English</td>
+  <td data-sort="60602">60.6K</td>
+  <td data-sort="9410">9.4K</td>
+  <td data-sort="10750084">10.8M</td>
+  <td data-sort="6213">6.2K</td>
+  <td></td>
+  <td><a href="https://x.com/karpathy/status/1617979122625712128" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td><strong>Thariq Shihipar</strong><br><a href="https://x.com/trq212" target="_blank">@trq212</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">We just released Claude Code channels, which allows you to control your Claude Code session through select MCPs, starting with Telegram and Discord. Use this to message Claude Code directly from your …</td>
+  <td data-sort="25577">25.6K</td>
+  <td data-sort="4164">4.2K</td>
+  <td data-sort="7245241">7.2M</td>
+  <td data-sort="18162">18.2K</td>
+  <td></td>
+  <td><a href="https://x.com/trq212/status/2034761016320696565" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td><strong>Google Labs</strong><br><a href="https://x.com/GoogleLabs" target="_blank">@GoogleLabs</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Introducing the new @stitchbygoogle, Google's vibe design platform that transforms natural language into high-fidelity designs in one seamless flow. 🎨 Create with a smarter design agent: Describe a n…</td>
+  <td data-sort="16245">16.2K</td>
+  <td data-sort="2893">2.9K</td>
+  <td data-sort="6319299">6.3M</td>
+  <td data-sort="13909">13.9K</td>
+  <td></td>
+  <td><a href="https://x.com/GoogleLabs/status/2034337527293944228" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>4</td>
+  <td><strong>Andrej Karpathy</strong><br><a href="https://x.com/karpathy" target="_blank">@karpathy</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Thank you Jensen and NVIDIA! She's a real beauty! I was told I'd be getting a secret gift, with a hint that it requires 20 amps. (So I knew it had to be good). She'll make for a beautiful, spacious ho…</td>
+  <td data-sort="18960">19.0K</td>
+  <td data-sort="927">927</td>
+  <td data-sort="983558">983.6K</td>
+  <td data-sort="1943">1.9K</td>
+  <td></td>
+  <td><a href="https://x.com/karpathy/status/2034321875506196585" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td><strong>Amjad Masad</strong><br><a href="https://x.com/amasad" target="_blank">@amasad</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">This was so controversial to say last year. Now it's basically a fact—they're adding to the Python stdlib.</td>
+  <td data-sort="10604">10.6K</td>
+  <td data-sort="1067">1.1K</td>
+  <td data-sort="671373">671.4K</td>
+  <td data-sort="563">563</td>
+  <td></td>
+  <td><a href="https://x.com/amasad/status/2034149267871567921" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>6</td>
+  <td><strong>Lenny Rachitsky</strong><br><a href="https://x.com/lennysan" target="_blank">@lennysan</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">Today I'm releasing my entire newsletter archive (350+ posts) and all podcast transcripts (300+ episodes) as AI-friendly Markdown files. Plus an MCP server and GitHub repo.</td>
+  <td data-sort="2480">2.5K</td>
+  <td data-sort="409">409</td>
+  <td data-sort="608390">608.4K</td>
+  <td data-sort="3341">3.3K</td>
+  <td></td>
+  <td><a href="https://x.com/lennysan/status/2033958104967352587" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>7</td>
+  <td><strong>Thariq Shihipar</strong><br><a href="https://x.com/trq212" target="_blank">@trq212</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">I put a lot of heart into my technical writing, I hope it's useful to you all. 📌 Here's a pinned thread of everything I've written. (much of this will be posted on the Claude blog soon as well)</td>
+  <td data-sort="6066">6.1K</td>
+  <td data-sort="677">677</td>
+  <td data-sort="588399">588.4K</td>
+  <td data-sort="11438">11.4K</td>
+  <td></td>
+  <td><a href="https://x.com/trq212/status/2035372716820218141" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>8</td>
+  <td><strong>Lenny Rachitsky</strong><br><a href="https://x.com/lennysan" target="_blank">@lennysan</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">My biggest takeaways from @qasar: 1. The real AI revolution over the next 5 to 10 years will happen in the physical world, not in software. While everyone obsesses over ChatGPT, Claude and coding agen…</td>
+  <td data-sort="1368">1.4K</td>
+  <td data-sort="198">198</td>
+  <td data-sort="575271">575.3K</td>
+  <td data-sort="2496">2.5K</td>
+  <td></td>
+  <td><a href="https://x.com/lennysan/status/2031062081710236084" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>9</td>
+  <td><strong>Andrej Karpathy</strong><br><a href="https://x.com/karpathy" target="_blank">@karpathy</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Had to go see Project Hail Mary right away (it's based on the book of Andy Weir, of also The Martian fame). Both very pleased and relieved to say that 1) the movie sticks very close to the book in bot…</td>
+  <td data-sort="8653">8.7K</td>
+  <td data-sort="380">380</td>
+  <td data-sort="560058">560.1K</td>
+  <td data-sort="1606">1.6K</td>
+  <td></td>
+  <td><a href="https://x.com/karpathy/status/2034865693544604001" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>10</td>
+  <td><strong>Andrej Karpathy</strong><br><a href="https://x.com/karpathy" target="_blank">@karpathy</a></td>
+  <td>2026-03-21</td>
+  <td class="text-cell">Thank you Sarah, my pleasure to come on the pod! And happy to do some more Q&amp;A in the replies.</td>
+  <td data-sort="4588">4.6K</td>
+  <td data-sort="367">367</td>
+  <td data-sort="518744">518.7K</td>
+  <td data-sort="2526">2.5K</td>
+  <td></td>
+  <td><a href="https://x.com/karpathy/status/2035158351357911527" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>11</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">AI AGENTS 101 (58 minute free masterclass) send this to anyone who wants to understand ai agents, claude skills, md files, how to get the most out of AI etc in plain english: 1. chat vs agents - chat …</td>
+  <td data-sort="2393">2.4K</td>
+  <td data-sort="310">310</td>
+  <td data-sort="339633">339.6K</td>
+  <td data-sort="5829">5.8K</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2034052610664116550" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>12</td>
+  <td><strong>Amanda Askell</strong><br><a href="https://x.com/AmandaAskell" target="_blank">@AmandaAskell</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">Perhaps I should get married again so that the media has a more recent man they can reference any time they mention me or my work.</td>
+  <td data-sort="3006">3.0K</td>
+  <td data-sort="105">105</td>
+  <td data-sort="337806">337.8K</td>
+  <td data-sort="178">178</td>
+  <td></td>
+  <td><a href="https://x.com/AmandaAskell/status/2034690963696967822" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>13</td>
+  <td><strong>Cat Wu</strong><br><a href="https://x.com/_catwu" target="_blank">@_catwu</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">The PM playbook was built on an assumption that the technology underneath your product is roughly stable With the current pace of model progress, this is no longer true. Here's how we've evolved the P…</td>
+  <td data-sort="1895">1.9K</td>
+  <td data-sort="199">199</td>
+  <td data-sort="318402">318.4K</td>
+  <td data-sort="2374">2.4K</td>
+  <td></td>
+  <td><a href="https://x.com/_catwu/status/2035104384007422347" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>14</td>
+  <td><strong>Alex Albert</strong><br><a href="https://x.com/alexalbert__" target="_blank">@alexalbert__</a></td>
+  <td>2026-03-13</td>
+  <td class="text-cell">Tons of improvements shipped with this one: - Opus 4.6 1M is now the default Opus model for Claude Code users on Max, Team, and Enterprise plans. - No more long context price increase in the API. - No…</td>
+  <td data-sort="1792">1.8K</td>
+  <td data-sort="119">119</td>
+  <td data-sort="287684">287.7K</td>
+  <td data-sort="235">235</td>
+  <td></td>
+  <td><a href="https://x.com/alexalbert__/status/2032522722551689363" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>15</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">I made a &quot;should I be trading?&quot; dashboard. Scores the market across 5 pillars: - volatility (put/call ratio, vix, positioning) - trend (spx vs 20d, 50d, 200d ma's) - breadth - momentum - macro</td>
+  <td data-sort="3082">3.1K</td>
+  <td data-sort="298">298</td>
+  <td data-sort="259842">259.8K</td>
+  <td data-sort="4780">4.8K</td>
+  <td>🔁</td>
+  <td><a href="https://x.com/investingluc/status/2034395672775131377" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>16</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">i went to a mercedes dealership i found a car i liked, met a nice salesman decided i wanted to buy the car was negotiating via email decided to buy the car thought i was genius because i got 5% off ca…</td>
+  <td data-sort="3694">3.7K</td>
+  <td data-sort="71">71</td>
+  <td data-sort="251801">251.8K</td>
+  <td data-sort="138">138</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2034612900501823822" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>17</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-16</td>
+  <td class="text-cell">claude code + obsidian in under 1 minute</td>
+  <td data-sort="3173">3.2K</td>
+  <td data-sort="199">199</td>
+  <td data-sort="244917">244.9K</td>
+  <td data-sort="4360">4.4K</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2033541383504478226" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>18</td>
+  <td><strong>Aaron Levie</strong><br><a href="https://x.com/levie" target="_blank">@levie</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Without getting into the specific numbers, this underlying concept and trend is going to be very real. For any worker who is able to wield AI agents effectively in an organization, their compute budge…</td>
+  <td data-sort="492">492</td>
+  <td data-sort="69">69</td>
+  <td data-sort="242594">242.6K</td>
+  <td data-sort="412">412</td>
+  <td></td>
+  <td><a href="https://x.com/levie/status/2034833274506281061" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>19</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">Watch this [Brian Roemmele: Every software company in the world needs to have a Claw strategy - Jensen Huang]</td>
+  <td data-sort="1081">1.1K</td>
+  <td data-sort="109">109</td>
+  <td data-sort="223243">223.2K</td>
+  <td data-sort="1525">1.5K</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2033882311935025551" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>20</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">THE ULTIMATE GUIDE TO OPENCLAW (1hr free masterclass) 1. fix memory so it compounds add MEMORY.md + daily logs. instruct it to promote important learnings into MEMORY.md because this is what makes it …</td>
+  <td data-sort="1831">1.8K</td>
+  <td data-sort="277">277</td>
+  <td data-sort="189500">189.5K</td>
+  <td data-sort="4331">4.3K</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2034778615464735000" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>21</td>
+  <td><strong>Andrej Karpathy</strong><br><a href="https://x.com/karpathy" target="_blank">@karpathy</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">(link to blast from the past) youtube.com Opening Keynote at GTC 2015: Leaps in Visual Computing NVIDIA CEO and co-founder Jen-Hsun Huang took the stage for the GPU Technology Conference in the San Jo…</td>
+  <td data-sort="639">639</td>
+  <td data-sort="37">37</td>
+  <td data-sort="162726">162.7K</td>
+  <td data-sort="146">146</td>
+  <td></td>
+  <td><a href="https://x.com/karpathy/status/2034325950310355072" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>22</td>
+  <td><strong>Boris Cherny</strong><br><a href="https://x.com/bcherny" target="_blank">@bcherny</a></td>
+  <td>2026-03-21</td>
+  <td class="text-cell">Desktop and claude.ai should be feeling faster</td>
+  <td data-sort="1209">1.2K</td>
+  <td data-sort="31">31</td>
+  <td data-sort="159999">160.0K</td>
+  <td data-sort="127">127</td>
+  <td></td>
+  <td><a href="https://x.com/bcherny/status/2035156025913782633" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>23</td>
+  <td><strong>Zara Zhang</strong><br><a href="https://x.com/zarazhangrui" target="_blank">@zarazhangrui</a></td>
+  <td>2026-03-21</td>
+  <td class="text-cell">Almost every AI power user I know is MORE stressed and busier after using AI, not less What people thought AI would do: 10x productivity so that we can finish work earlier &amp; relax more What it's actua…</td>
+  <td data-sort="2060">2.1K</td>
+  <td data-sort="290">290</td>
+  <td data-sort="158050">158.1K</td>
+  <td data-sort="347">347</td>
+  <td></td>
+  <td><a href="https://x.com/zarazhangrui/status/2035251996564103267" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>24</td>
+  <td><strong>Aaron Levie</strong><br><a href="https://x.com/levie" target="_blank">@levie</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">Had meetings and a dinner with 20+ enterprise AI and IT leaders today. Lots of interesting conversations around the state of AI in large enterprises, especially regulated businesses. Here are some of …</td>
+  <td data-sort="894">894</td>
+  <td data-sort="130">130</td>
+  <td data-sort="144025">144.0K</td>
+  <td data-sort="1294">1.3K</td>
+  <td></td>
+  <td><a href="https://x.com/levie/status/2034484203522261293" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>25</td>
+  <td><strong>Amjad Masad</strong><br><a href="https://x.com/amasad" target="_blank">@amasad</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Important to note that Replit has been on the App Store for 4 years and core functionality is exactly the same: You type (or generate) code, we compile on the server, and open a webview. Never have be…</td>
+  <td data-sort="1021">1.0K</td>
+  <td data-sort="55">55</td>
+  <td data-sort="143999">144.0K</td>
+  <td data-sort="171">171</td>
+  <td></td>
+  <td><a href="https://x.com/amasad/status/2035091750533177648" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>26</td>
+  <td><strong>Aaron Levie</strong><br><a href="https://x.com/levie" target="_blank">@levie</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">The official Box CLI is here. Now you can use Box via Claude Code, Codex, Perplexity Computer, OpenClaw &amp; more as a full cloud file system for agents. Available to all users, including free users with…</td>
+  <td data-sort="662">662</td>
+  <td data-sort="58">58</td>
+  <td data-sort="130904">130.9K</td>
+  <td data-sort="419">419</td>
+  <td></td>
+  <td><a href="https://x.com/levie/status/2034023235654980049" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>27</td>
+  <td><strong>Boris Cherny</strong><br><a href="https://x.com/bcherny" target="_blank">@bcherny</a></td>
+  <td>2026-03-21</td>
+  <td class="text-cell">Join our team [re: Claude Code comms role at Anthropic]</td>
+  <td data-sort="594">594</td>
+  <td data-sort="16">16</td>
+  <td data-sort="130254">130.3K</td>
+  <td data-sort="88">88</td>
+  <td></td>
+  <td><a href="https://x.com/bcherny/status/2035156929077493770" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>28</td>
+  <td><strong>Venture Twins</strong><br><a href="https://x.com/venturetwins" target="_blank">@venturetwins</a></td>
+  <td>2026-03-21</td>
+  <td class="text-cell">This witch hunt around AI is going to look so ridiculous in a few years. I cannot believe we're genuinely canceling books because the author may have used AI in the writing or editing process. That's …</td>
+  <td data-sort="549">549</td>
+  <td data-sort="92">92</td>
+  <td data-sort="128711">128.7K</td>
+  <td data-sort="62">62</td>
+  <td></td>
+  <td><a href="https://x.com/venturetwins/status/2035156866167448008" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>29</td>
+  <td><strong>Aaron Levie</strong><br><a href="https://x.com/levie" target="_blank">@levie</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Agents will outnumber human users on the web by orders of magnitude. Just like people, they will need a way to pay for services they use.</td>
+  <td data-sort="442">442</td>
+  <td data-sort="62">62</td>
+  <td data-sort="124444">124.4K</td>
+  <td data-sort="310">310</td>
+  <td></td>
+  <td><a href="https://x.com/levie/status/2034283304401113453" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>30</td>
+  <td><strong>Josh Woodward</strong><br><a href="https://x.com/joshwoodward" target="_blank">@joshwoodward</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">✅ Papercut fixed: Gemini won't cut you off if you pause while talking on Android anymore. (iOS in a few weeks!) So next time you hit the mic icon, feel free to pause, take a breath, or ramble.</td>
+  <td data-sort="1405">1.4K</td>
+  <td data-sort="93">93</td>
+  <td data-sort="123453">123.5K</td>
+  <td data-sort="139">139</td>
+  <td></td>
+  <td><a href="https://x.com/joshwoodward/status/2034797067344998862" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>31</td>
+  <td><strong>Alex Alex Albert</strong><br><a href="https://x.com/alexalbert__" target="_blank">@alexalbert__</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">Generative UI is here and it works very very well [re: Claude interactive charts]</td>
+  <td data-sort="951">951</td>
+  <td data-sort="31">31</td>
+  <td data-sort="121230">121.2K</td>
+  <td data-sort="202">202</td>
+  <td></td>
+  <td><a href="https://x.com/alexalbert__/status/2032161705506324936" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>32</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Google is the default search engine on Comet iOS (unlike on Comet desktop): Most mobile browser searches are around navigating to restaurant or local shops, checking scores, shopping, hotels. Google d…</td>
+  <td data-sort="1543">1.5K</td>
+  <td data-sort="85">85</td>
+  <td data-sort="116203">116.2K</td>
+  <td data-sort="128">128</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2034334258790330459" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>33</td>
+  <td><strong>Riley Brown</strong><br><a href="https://x.com/rileybrown" target="_blank">@rileybrown</a></td>
+  <td>2026-03-21</td>
+  <td class="text-cell">Homie is the most efficient YouTuber of all time</td>
+  <td data-sort="2079">2.1K</td>
+  <td data-sort="47">47</td>
+  <td data-sort="109885">109.9K</td>
+  <td data-sort="298">298</td>
+  <td></td>
+  <td><a href="https://x.com/rileybrown/status/2035285422163857504" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>34</td>
+  <td><strong>Aaron Levie</strong><br><a href="https://x.com/levie" target="_blank">@levie</a></td>
+  <td>2026-03-21</td>
+  <td class="text-cell">It is quite ridiculous how agile you have to be with your AI agent stack right now. Whatever you spent 6 months perfecting 12 months ago probably is already out of date and you're better off doing a r…</td>
+  <td data-sort="444">444</td>
+  <td data-sort="52">52</td>
+  <td data-sort="101924">101.9K</td>
+  <td data-sort="338">338</td>
+  <td></td>
+  <td><a href="https://x.com/levie/status/2035171720945115469" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>35</td>
+  <td><strong>Andrej Karpathy</strong><br><a href="https://x.com/karpathy" target="_blank">@karpathy</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Andy Weir showing some of the spreadsheets underlying the calculations in the book youtube.com/watch?v=lYHCTE i mean, it's not quality scifi if it doesn't come with a supplementary whitepaper</td>
+  <td data-sort="935">935</td>
+  <td data-sort="51">51</td>
+  <td data-sort="97344">97.3K</td>
+  <td data-sort="282">282</td>
+  <td></td>
+  <td><a href="https://x.com/karpathy/status/2034873049753997619" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>36</td>
+  <td><strong>Amjad Masad</strong><br><a href="https://x.com/amasad" target="_blank">@amasad</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Imagine leaving a product requirements meeting and Replit is already building the MVP via Granola MCP.</td>
+  <td data-sort="800">800</td>
+  <td data-sort="52">52</td>
+  <td data-sort="94377">94.4K</td>
+  <td data-sort="367">367</td>
+  <td></td>
+  <td><a href="https://x.com/amasad/status/2035077510720102465" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>37</td>
+  <td><strong>Guillermo Rauch</strong><br><a href="https://x.com/rauchg" target="_blank">@rauchg</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Next.js 16.2 is an agent-native framework. AGENTS.md + bundled docs make your agent an expert in the exact version of Next.js you're using. @vercel/next-browser gets your agent a purpose-built tool to…</td>
+  <td data-sort="955">955</td>
+  <td data-sort="70">70</td>
+  <td data-sort="91685">91.7K</td>
+  <td data-sort="486">486</td>
+  <td></td>
+  <td><a href="https://x.com/rauchg/status/2035076089861857500" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>38</td>
+  <td><strong>Guillermo Rauch</strong><br><a href="https://x.com/rauchg" target="_blank">@rauchg</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Next.js 16.2 &quot;Snow Leopard&quot; 🐆 i.e.: sheer focus on performance, agentic developer experience, robustness</td>
+  <td data-sort="668">668</td>
+  <td data-sort="18">18</td>
+  <td data-sort="89009">89.0K</td>
+  <td data-sort="60">60</td>
+  <td></td>
+  <td><a href="https://x.com/rauchg/status/2034383612414754983" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>39</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-16</td>
+  <td class="text-cell">thinking about the 20% meta mass layoffs... if you work at FAANG in 2026, you basically just need to assume you're getting laid off and plan accordingly</td>
+  <td data-sort="478">478</td>
+  <td data-sort="32">32</td>
+  <td data-sort="83163">83.2K</td>
+  <td data-sort="61">61</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2033536794525052932" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>40</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Comet iOS is finally ready. Thanks for those who waited patiently for it. Appreciate your support!</td>
+  <td data-sort="973">973</td>
+  <td data-sort="104">104</td>
+  <td data-sort="82581">82.6K</td>
+  <td data-sort="87">87</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2034316312516907311" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>41</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">claude cowork and manus ai are probably two of the most underrated ai tools I can think of</td>
+  <td data-sort="1187">1.2K</td>
+  <td data-sort="54">54</td>
+  <td data-sort="81036">81.0K</td>
+  <td data-sort="469">469</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2033962395576472046" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>42</td>
+  <td><strong>Alex Albert</strong><br><a href="https://x.com/alexalbert__" target="_blank">@alexalbert__</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">We're hosting a webinar today at 10am PT that should be very helpful for folks trying to learn how to apply AI to their work. We'll be sharing best practices on how to use new products like Claude for…</td>
+  <td data-sort="727">727</td>
+  <td data-sort="39">39</td>
+  <td data-sort="78531">78.5K</td>
+  <td data-sort="246">246</td>
+  <td></td>
+  <td><a href="https://x.com/alexalbert__/status/2034276242317566107" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>43</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">this AI video gets you thinking... h/t @streetartglobe</td>
+  <td data-sort="772">772</td>
+  <td data-sort="154">154</td>
+  <td data-sort="76288">76.3K</td>
+  <td data-sort="485">485</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2033316430851006966" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>44</td>
+  <td><strong>Peter G. Yang</strong><br><a href="https://x.com/petergyang" target="_blank">@petergyang</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">&quot;Where you should be optimizing for is not management. It's to be the best builder in the world.&quot; I asked Geoff (CPO Ramp) how tech employees should think about their career: &quot;Management is probably d…</td>
+  <td data-sort="338">338</td>
+  <td data-sort="40">40</td>
+  <td data-sort="73558">73.6K</td>
+  <td data-sort="319">319</td>
+  <td></td>
+  <td><a href="https://x.com/petergyang/status/2033241918562513303" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>45</td>
+  <td><strong>Andrej Karpathy</strong><br><a href="https://x.com/karpathy" target="_blank">@karpathy</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Ugh X breaks time links, it's at 26:17</td>
+  <td data-sort="326">326</td>
+  <td data-sort="6">6</td>
+  <td data-sort="72023">72.0K</td>
+  <td data-sort="20">20</td>
+  <td></td>
+  <td><a href="https://x.com/karpathy/status/2034329390377762848" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>46</td>
+  <td><strong>Swyx</strong><br><a href="https://x.com/swyx" target="_blank">@swyx</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">Replit is the best example of what @paulg calls a &quot;cockroach&quot; - no matter what happens in the outside world, they survive and thrive. Replit is no longer for underage students learning to kode.</td>
+  <td data-sort="405">405</td>
+  <td data-sort="26">26</td>
+  <td data-sort="69712">69.7K</td>
+  <td data-sort="148">148</td>
+  <td></td>
+  <td><a href="https://x.com/swyx/status/2031895390254219277" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>47</td>
+  <td><strong>Guillermo Rauch</strong><br><a href="https://x.com/rauchg" target="_blank">@rauchg</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">It's an honor to welcome Mitchell Hashimoto to the @vercel board. Mitchell built both an incredible company and foundational infrastructure, always putting open source and developers first.</td>
+  <td data-sort="755">755</td>
+  <td data-sort="24">24</td>
+  <td data-sort="67432">67.4K</td>
+  <td data-sort="54">54</td>
+  <td></td>
+  <td><a href="https://x.com/rauchg/status/2034378740197912625" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>48</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-16</td>
+  <td class="text-cell">Computer can now use your local browser Comet as a tool. Which makes it possible for Computer to do anything, even without connectors or MCPs. This is a unique advantage Computer possesses that no oth…</td>
+  <td data-sort="677">677</td>
+  <td data-sort="62">62</td>
+  <td data-sort="67064">67.1K</td>
+  <td data-sort="180">180</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2033598960238277059" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>49</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-16</td>
+  <td class="text-cell">With the iOS, Android, and Comet rollout, Perplexity Computer is the most widely deployed orchestra of agents by far. There are rough edges in frontend, connectors, billing and infrastructure that wil…</td>
+  <td data-sort="558">558</td>
+  <td data-sort="40">40</td>
+  <td data-sort="65426">65.4K</td>
+  <td data-sort="45">45</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2033603347534713300" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>50</td>
+  <td><strong>Amjad Masad</strong><br><a href="https://x.com/amasad" target="_blank">@amasad</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Happy Eid! 😊</td>
+  <td data-sort="6018">6.0K</td>
+  <td data-sort="214">214</td>
+  <td data-sort="64235">64.2K</td>
+  <td data-sort="55">55</td>
+  <td></td>
+  <td><a href="https://x.com/amasad/status/2034877335917519068" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>51</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Perplexity Computer can now connect to to market research data from Pitchbook, Statista and CB Insights, everything that a VC or PE firm has access to. Enjoy!</td>
+  <td data-sort="989">989</td>
+  <td data-sort="102">102</td>
+  <td data-sort="61773">61.8K</td>
+  <td data-sort="483">483</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2035043246376984663" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>52</td>
+  <td><strong>Venture Twins</strong><br><a href="https://x.com/venturetwins" target="_blank">@venturetwins</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">I've been in venture for almost a decade, and I've never seen anything like the current YC batch. Truly blown away by what small teams are able to ship with AI. What a remarkable time to start a compa…</td>
+  <td data-sort="501">501</td>
+  <td data-sort="31">31</td>
+  <td data-sort="61406">61.4K</td>
+  <td data-sort="90">90</td>
+  <td></td>
+  <td><a href="https://x.com/venturetwins/status/2034688614870000128" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>53</td>
+  <td><strong>Ryo Lu</strong><br><a href="https://x.com/ryolu_" target="_blank">@ryolu_</a></td>
+  <td>2026-03-21</td>
+  <td class="text-cell">still early. but clearer now. cursor.com/glass</td>
+  <td data-sort="385">385</td>
+  <td data-sort="14">14</td>
+  <td data-sort="48547">48.5K</td>
+  <td data-sort="98">98</td>
+  <td></td>
+  <td><a href="https://x.com/ryolu_/status/2035355825477447907" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>54</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">May seem farfetched, but this applies to non-engineers too. There are Perplexity Computer users projected to spend hundreds of thousands of dollars (per user, not the org) on annualized basis.</td>
+  <td data-sort="425">425</td>
+  <td data-sort="31">31</td>
+  <td data-sort="46339">46.3K</td>
+  <td data-sort="64">64</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2035082790816161982" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>55</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-16</td>
+  <td class="text-cell">Perplexity Computer has been rolled out to all Android users. Update your Perplexity app and toggle to Computer to get started!</td>
+  <td data-sort="965">965</td>
+  <td data-sort="66">66</td>
+  <td data-sort="46054">46.1K</td>
+  <td data-sort="53">53</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2033561054324953432" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>56</td>
+  <td><strong>Amjad Masad</strong><br><a href="https://x.com/amasad" target="_blank">@amasad</a></td>
+  <td>2026-03-12</td>
+  <td class="text-cell">Any interest in the tech details behind agent 4? We had to solve gnarly problems around forking and merging entire compute environments to run parallel agents.</td>
+  <td data-sort="447">447</td>
+  <td data-sort="17">17</td>
+  <td data-sort="43474">43.5K</td>
+  <td data-sort="97">97</td>
+  <td></td>
+  <td><a href="https://x.com/amasad/status/2032234185654747627" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>57</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">Perplexity Health Computer</td>
+  <td data-sort="463">463</td>
+  <td data-sort="38">38</td>
+  <td data-sort="41792">41.8K</td>
+  <td data-sort="76">76</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2034692553875103874" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>58</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">reminder that you're not behind, it's just moving too fast</td>
+  <td data-sort="934">934</td>
+  <td data-sort="142">142</td>
+  <td data-sort="40181">40.2K</td>
+  <td data-sort="192">192</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2034985502600786002" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>59</td>
+  <td><strong>Garry Tan</strong><br><a href="https://x.com/garrytan" target="_blank">@garrytan</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">Yeah we have an AI addiction and it's awesome</td>
+  <td data-sort="158">158</td>
+  <td data-sort="28">28</td>
+  <td data-sort="38631">38.6K</td>
+  <td data-sort="34">34</td>
+  <td></td>
+  <td><a href="https://x.com/garrytan/status/2035634992211190214" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>60</td>
+  <td><strong>Amjad Masad</strong><br><a href="https://x.com/amasad" target="_blank">@amasad</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">The most magical thing about this is once when you're done infinitely exploring designs you can just click &quot;Build&quot; and you get a production app!</td>
+  <td data-sort="288">288</td>
+  <td data-sort="17">17</td>
+  <td data-sort="38022">38.0K</td>
+  <td data-sort="91">91</td>
+  <td></td>
+  <td><a href="https://x.com/amasad/status/2034702399718539355" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>61</td>
+  <td><strong>Steven Johnson</strong><br><a href="https://x.com/stevenbjohnson" target="_blank">@stevenbjohnson</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">Put aside the predictions, his skills as an *explainer* of tech were just out of this world — here in front of what was clearly an audience that had minimal experience with PCs at all. [re: Steve Jobs…</td>
+  <td data-sort="260">260</td>
+  <td data-sort="37">37</td>
+  <td data-sort="37874">37.9K</td>
+  <td data-sort="211">211</td>
+  <td></td>
+  <td><a href="https://x.com/stevenbjohnson/status/2033025987391402012" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>62</td>
+  <td><strong>Cat Wu</strong><br><a href="https://x.com/_catwu" target="_blank">@_catwu</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">We now support custom environments when you run Claude Code remotely via claude.ai/code, Claude desktop, and Claude mobile apps!</td>
+  <td data-sort="264">264</td>
+  <td data-sort="17">17</td>
+  <td data-sort="35694">35.7K</td>
+  <td data-sort="108">108</td>
+  <td></td>
+  <td><a href="https://x.com/_catwu/status/2033705960959840649" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>63</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">this is everything</td>
+  <td data-sort="446">446</td>
+  <td data-sort="23">23</td>
+  <td data-sort="35597">35.6K</td>
+  <td data-sort="108">108</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2034454051316764997" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>64</td>
+  <td><strong>Lulu Meservey</strong><br><a href="https://x.com/lulumeservey" target="_blank">@lulumeservey</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">Spokesman thought he cooked here, but OpenAI deserved better It's one thing to have a cute analogy (with help from ChatGPT?) It's another to be strategic with your comms, and belittling Ramp is the op…</td>
+  <td data-sort="131">131</td>
+  <td data-sort="4">4</td>
+  <td data-sort="34226">34.2K</td>
+  <td data-sort="43">43</td>
+  <td></td>
+  <td><a href="https://x.com/lulumeservey/status/2035569874685087845" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>65</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">A lot of mundane jobs like testing software products and doing quality assessment are on their way out.</td>
+  <td data-sort="371">371</td>
+  <td data-sort="29">29</td>
+  <td data-sort="34128">34.1K</td>
+  <td data-sort="72">72</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2034766419070796211" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>66</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">google stitch etc is getting really good everyone is a designer now</td>
+  <td data-sort="223">223</td>
+  <td data-sort="5">5</td>
+  <td data-sort="34094">34.1K</td>
+  <td data-sort="115">115</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2034614610456686759" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>67</td>
+  <td><strong>Guillermo Rauch</strong><br><a href="https://x.com/rauchg" target="_blank">@rauchg</a></td>
+  <td>2026-03-21</td>
+  <td class="text-cell">Understand the universe</td>
+  <td data-sort="544">544</td>
+  <td data-sort="58">58</td>
+  <td data-sort="32169">32.2K</td>
+  <td data-sort="181">181</td>
+  <td></td>
+  <td><a href="https://x.com/rauchg/status/2035231071869313075" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>68</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">This is exactly why we built Computer for iOS. It does the work and you get to live and be present.</td>
+  <td data-sort="392">392</td>
+  <td data-sort="20">20</td>
+  <td data-sort="31658">31.7K</td>
+  <td data-sort="35">35</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2033298204645867723" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>69</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">Comet is the AI Browser for the Enterprise. Can be rolled out to thousands internally via MDM. Integrated with @CrowdStrike's Falcon for detecting suspicious links and files. Controllable for what and…</td>
+  <td data-sort="449">449</td>
+  <td data-sort="36">36</td>
+  <td data-sort="31413">31.4K</td>
+  <td data-sort="76">76</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2033951931752976624" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>70</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">some days it's more fun working with AI agents than human beings</td>
+  <td data-sort="586">586</td>
+  <td data-sort="37">37</td>
+  <td data-sort="29374">29.4K</td>
+  <td data-sort="30">30</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2033915590285418829" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>71</td>
+  <td><strong>George Mack</strong><br><a href="https://x.com/george__mack" target="_blank">@george__mack</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">What's the biggest thing you've done to increase your attention to detail?</td>
+  <td data-sort="115">115</td>
+  <td data-sort="7">7</td>
+  <td data-sort="28805">28.8K</td>
+  <td data-sort="97">97</td>
+  <td></td>
+  <td><a href="https://x.com/george__mack/status/2034316979725869205" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>72</td>
+  <td><strong>Zara Zhang</strong><br><a href="https://x.com/zarazhangrui" target="_blank">@zarazhangrui</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">Introducing MySay, an AI that asks you questions via voice, and turns what you said into tweets and LinkedIn posts that actually sound like you. This is the only AI writing solution I've found that do…</td>
+  <td data-sort="340">340</td>
+  <td data-sort="34">34</td>
+  <td data-sort="28672">28.7K</td>
+  <td data-sort="254">254</td>
+  <td></td>
+  <td><a href="https://x.com/zarazhangrui/status/2034699643104501958" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>73</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">Computer on Comet with browser control to kinda inject the AGI into your veins for real. Nothing more real than literally watching your entire set of pixels you're controlling taken over by the AGI.</td>
+  <td data-sort="585">585</td>
+  <td data-sort="33">33</td>
+  <td data-sort="28292">28.3K</td>
+  <td data-sort="62">62</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2033735978901467213" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>74</td>
+  <td><strong>PJ Ace</strong><br><a href="https://x.com/PJaccetturo" target="_blank">@PJaccetturo</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Hollywood's Biggest Problem is not AI The biggest problem in the film industry is not AI disruption. It's not shrinking budgets. Or the oversaturation of content. These are all serious headwinds...</td>
+  <td data-sort="183">183</td>
+  <td data-sort="25">25</td>
+  <td data-sort="27699">27.7K</td>
+  <td data-sort="115">115</td>
+  <td></td>
+  <td><a href="https://x.com/PJaccetturo/status/2034332575742021637" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>75</td>
+  <td><strong>Cat Wu</strong><br><a href="https://x.com/_catwu" target="_blank">@_catwu</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">4/ Do the simple thing With agentic systems, failures compound with system complexity. Find the simplest thing that works.</td>
+  <td data-sort="171">171</td>
+  <td data-sort="5">5</td>
+  <td data-sort="26005">26.0K</td>
+  <td data-sort="25">25</td>
+  <td></td>
+  <td><a href="https://x.com/_catwu/status/2035104389808222383" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>76</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">Review of Perplexity Computer with ten different example apps built by Computer</td>
+  <td data-sort="222">222</td>
+  <td data-sort="18">18</td>
+  <td data-sort="25198">25.2K</td>
+  <td data-sort="162">162</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2034516671243895049" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>77</td>
+  <td><strong>Lulu Meservey</strong><br><a href="https://x.com/lulumeservey" target="_blank">@lulumeservey</a></td>
+  <td>2026-03-21</td>
+  <td class="text-cell">Delve has invented vibe compliance</td>
+  <td data-sort="186">186</td>
+  <td data-sort="8">8</td>
+  <td data-sort="24635">24.6K</td>
+  <td data-sort="17">17</td>
+  <td></td>
+  <td><a href="https://x.com/lulumeservey/status/2035204162649051477" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>78</td>
+  <td><strong>Cat Wu</strong><br><a href="https://x.com/_catwu" target="_blank">@_catwu</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Bihan Jiang (Director of Product, Decagon) and Kai Xin Tai (Senior Product Manager, Datadog) also shared how their teams get a prototype in front of a customer way faster than they used to.</td>
+  <td data-sort="251">251</td>
+  <td data-sort="18">18</td>
+  <td data-sort="23754">23.8K</td>
+  <td data-sort="396">396</td>
+  <td></td>
+  <td><a href="https://x.com/_catwu/status/2035104391137784111" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>79</td>
+  <td><strong>George Mack</strong><br><a href="https://x.com/george__mack" target="_blank">@george__mack</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">The five stages from low agency to high agency</td>
+  <td data-sort="342">342</td>
+  <td data-sort="49">49</td>
+  <td data-sort="23552">23.6K</td>
+  <td data-sort="260">260</td>
+  <td></td>
+  <td><a href="https://x.com/george__mack/status/2033276561626210741" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>80</td>
+  <td><strong>Zara Zhang</strong><br><a href="https://x.com/zarazhangrui" target="_blank">@zarazhangrui</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">The new @karpathy podcast with @NoPriorsPod is a must-watch. I turned the most surprising insights &amp; anecdotes into a webpage. For each, you can easily jump to the timetamp in the video where it occur…</td>
+  <td data-sort="296">296</td>
+  <td data-sort="22">22</td>
+  <td data-sort="23458">23.5K</td>
+  <td data-sort="410">410</td>
+  <td></td>
+  <td><a href="https://x.com/zarazhangrui/status/2035069916215484495" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>81</td>
+  <td><strong>Riley Brown</strong><br><a href="https://x.com/rileybrown" target="_blank">@rileybrown</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">Codex 5.4 is really lethargic AGI</td>
+  <td data-sort="165">165</td>
+  <td data-sort="6">6</td>
+  <td data-sort="23374">23.4K</td>
+  <td data-sort="8">8</td>
+  <td></td>
+  <td><a href="https://x.com/rileybrown/status/2035543331334476204" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>82</td>
+  <td><strong>George Mack</strong><br><a href="https://x.com/george__mack" target="_blank">@george__mack</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">The word &quot;soon&quot; was the anglo-saxon word for &quot;now&quot;. But after so many generations of people saying &quot;I'll do that soon&quot; and not doing the thing, soon has ended up meaning what it means today.</td>
+  <td data-sort="227">227</td>
+  <td data-sort="14">14</td>
+  <td data-sort="23302">23.3K</td>
+  <td data-sort="46">46</td>
+  <td></td>
+  <td><a href="https://x.com/george__mack/status/2033955793025044971" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>83</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Bloomberg Terminal for your body</td>
+  <td data-sort="228">228</td>
+  <td data-sort="8">8</td>
+  <td data-sort="23043">23.0K</td>
+  <td data-sort="59">59</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2034797266826141772" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>84</td>
+  <td><strong>Amjad Masad</strong><br><a href="https://x.com/amasad" target="_blank">@amasad</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">More than just the MRR this is impressive growth rate — can compound quickly!</td>
+  <td data-sort="147">147</td>
+  <td data-sort="3">3</td>
+  <td data-sort="22390">22.4K</td>
+  <td data-sort="59">59</td>
+  <td></td>
+  <td><a href="https://x.com/amasad/status/2034379488948269379" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>85</td>
+  <td><strong>Amjad Masad</strong><br><a href="https://x.com/amasad" target="_blank">@amasad</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">Yup</td>
+  <td data-sort="136">136</td>
+  <td data-sort="3">3</td>
+  <td data-sort="22164">22.2K</td>
+  <td data-sort="6">6</td>
+  <td></td>
+  <td><a href="https://x.com/amasad/status/2034520291049975903" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>86</td>
+  <td><strong>Hamel Husain</strong><br><a href="https://x.com/HamelHusain" target="_blank">@HamelHusain</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">I have been using this - its a very nice addition. Still not quite as nice of a UX as Claw, mainly because it doesn't chat with you in the foreground [re: Claude Code channels]</td>
+  <td data-sort="99">99</td>
+  <td data-sort="0">0</td>
+  <td data-sort="21253">21.3K</td>
+  <td data-sort="40">40</td>
+  <td></td>
+  <td><a href="https://x.com/HamelHusain/status/2035412235175244174" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>87</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Comet's top in Utilities and 3rd overall as of now</td>
+  <td data-sort="479">479</td>
+  <td data-sort="25">25</td>
+  <td data-sort="20589">20.6K</td>
+  <td data-sort="17">17</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2034414529103454630" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>88</td>
+  <td><strong>Amjad Masad</strong><br><a href="https://x.com/amasad" target="_blank">@amasad</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">The best seller at Replit had previously never sold a day in his life.</td>
+  <td data-sort="175">175</td>
+  <td data-sort="9">9</td>
+  <td data-sort="20003">20.0K</td>
+  <td data-sort="64">64</td>
+  <td></td>
+  <td><a href="https://x.com/amasad/status/2034381885129073018" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>89</td>
+  <td><strong>Garry Tan</strong><br><a href="https://x.com/garrytan" target="_blank">@garrytan</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">I did slip one easter egg for YC into my /office-hours skill</td>
+  <td data-sort="129">129</td>
+  <td data-sort="4">4</td>
+  <td data-sort="19288">19.3K</td>
+  <td data-sort="36">36</td>
+  <td></td>
+  <td><a href="https://x.com/garrytan/status/2034853668739252419" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>90</td>
+  <td><strong>Peter G. Yang</strong><br><a href="https://x.com/petergyang" target="_blank">@petergyang</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">Don't be mistaken by this man's smile, he's the most ruthlessly honest CPO I've interviewed. 😉 Some snippets from our chat: &quot;Management is probably dead.&quot; &quot;If you're not in Claude Code, you're probab…</td>
+  <td data-sort="124">124</td>
+  <td data-sort="9">9</td>
+  <td data-sort="18971">19.0K</td>
+  <td data-sort="108">108</td>
+  <td></td>
+  <td><a href="https://x.com/petergyang/status/2032970091181257003" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>91</td>
+  <td><strong>George Mack</strong><br><a href="https://x.com/george__mack" target="_blank">@george__mack</a></td>
+  <td>2026-03-16</td>
+  <td class="text-cell">Winston Churchill has got to be one of the hardest people to kill of all time. Here's a list of everything that tried to kill Churchill from his biography: A school stabbing, a 300 foot fall, pneumoni…</td>
+  <td data-sort="173">173</td>
+  <td data-sort="15">15</td>
+  <td data-sort="18835">18.8K</td>
+  <td data-sort="40">40</td>
+  <td></td>
+  <td><a href="https://x.com/george__mack/status/2033513131004375143" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>92</td>
+  <td><strong>Hamel Husain</strong><br><a href="https://x.com/HamelHusain" target="_blank">@HamelHusain</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">re: Software without APIs are going to die. I am already using the Claude Chrome extension to interact with internal APIs of web applications to do things through agents. Claude is really good about r…</td>
+  <td data-sort="229">229</td>
+  <td data-sort="9">9</td>
+  <td data-sort="18680">18.7K</td>
+  <td data-sort="168">168</td>
+  <td></td>
+  <td><a href="https://x.com/HamelHusain/status/2035437067086569923" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>93</td>
+  <td><strong>Greg Isenberg</strong><br><a href="https://x.com/gregisenberg" target="_blank">@gregisenberg</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">I should livestream more build businesses live with AI people tune in and learn along the way could be fun</td>
+  <td data-sort="565">565</td>
+  <td data-sort="16">16</td>
+  <td data-sort="18640">18.6K</td>
+  <td data-sort="50">50</td>
+  <td></td>
+  <td><a href="https://x.com/gregisenberg/status/2035037736994816211" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>94</td>
+  <td><strong>Ryo Lu</strong><br><a href="https://x.com/ryolu_" target="_blank">@ryolu_</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">Frontier intelligence. Fraction of cost. Fast. Composer 2. [re: Cursor new model]</td>
+  <td data-sort="373">373</td>
+  <td data-sort="14">14</td>
+  <td data-sort="17887">17.9K</td>
+  <td data-sort="12">12</td>
+  <td></td>
+  <td><a href="https://x.com/ryolu_/status/2034690837444272266" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>95</td>
+  <td><strong>George Mack</strong><br><a href="https://x.com/george__mack" target="_blank">@george__mack</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">If consumption is how you learn, you'd be a professional chef, with a comedy special on Netflix, and dunking in the NBA.</td>
+  <td data-sort="353">353</td>
+  <td data-sort="42">42</td>
+  <td data-sort="16982">17.0K</td>
+  <td data-sort="103">103</td>
+  <td></td>
+  <td><a href="https://x.com/george__mack/status/2035055213141262576" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>96</td>
+  <td><strong>Venture Twins</strong><br><a href="https://x.com/venturetwins" target="_blank">@venturetwins</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">Fruit Love Island is the world's hottest new TV show. The first episode dropped a week ago, and it's gone vertical. Hundreds of millions of people are tuning in, thousands are voting, and celebrities …</td>
+  <td data-sort="109">109</td>
+  <td data-sort="17">17</td>
+  <td data-sort="16125">16.1K</td>
+  <td data-sort="65">65</td>
+  <td></td>
+  <td><a href="https://x.com/venturetwins/status/2035396622746804634" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>97</td>
+  <td><strong>Kevin Weil</strong><br><a href="https://x.com/kevinweil" target="_blank">@kevinweil</a></td>
+  <td>2026-03-17</td>
+  <td class="text-cell">I'll put a lot of money on the over, @jpatel41 :)</td>
+  <td data-sort="65">65</td>
+  <td data-sort="0">0</td>
+  <td data-sort="15002">15.0K</td>
+  <td data-sort="5">5</td>
+  <td></td>
+  <td><a href="https://x.com/kevinweil/status/2033845226993758717" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>98</td>
+  <td><strong>Kevin Weil</strong><br><a href="https://x.com/kevinweil" target="_blank">@kevinweil</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">This is the right take.</td>
+  <td data-sort="333">333</td>
+  <td data-sort="9">9</td>
+  <td data-sort="14939">14.9K</td>
+  <td data-sort="17">17</td>
+  <td></td>
+  <td><a href="https://x.com/kevinweil/status/2033286513904226568" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>99</td>
+  <td><strong>Venture Twins</strong><br><a href="https://x.com/venturetwins" target="_blank">@venturetwins</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">I think what I said here is getting intentionally misinterpreted, so for the sake of clarity: I don't believe that AI will replace human writers. But I do expect many writers will use AI tools in thei…</td>
+  <td data-sort="103">103</td>
+  <td data-sort="7">7</td>
+  <td data-sort="13394">13.4K</td>
+  <td data-sort="17">17</td>
+  <td></td>
+  <td><a href="https://x.com/venturetwins/status/2035457965428514824" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>100</td>
+  <td><strong>Josh Woodward</strong><br><a href="https://x.com/joshwoodward" target="_blank">@joshwoodward</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">Start building your first app for free at ai.studio/build [re: vibe coding in Google AI Studio]</td>
+  <td data-sort="229">229</td>
+  <td data-sort="11">11</td>
+  <td data-sort="12816">12.8K</td>
+  <td data-sort="26">26</td>
+  <td></td>
+  <td><a href="https://x.com/joshwoodward/status/2034665935777477005" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>101</td>
+  <td><strong>Josh Woodward</strong><br><a href="https://x.com/joshwoodward" target="_blank">@joshwoodward</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Huge Stitch update today! My favorite new feature: Stitch Live You can now click and *talk* to your designs (&quot;change this screen&quot;) or use Stitch as a sounding board for real-time design critiques, and…</td>
+  <td data-sort="210">210</td>
+  <td data-sort="20">20</td>
+  <td data-sort="12507">12.5K</td>
+  <td data-sort="30">30</td>
+  <td></td>
+  <td><a href="https://x.com/joshwoodward/status/2034342669808443896" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>102</td>
+  <td><strong>Lenny Rachitsky</strong><br><a href="https://x.com/lennysan" target="_blank">@lennysan</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">Nice</td>
+  <td data-sort="52">52</td>
+  <td data-sort="1">1</td>
+  <td data-sort="12067">12.1K</td>
+  <td data-sort="1">1</td>
+  <td></td>
+  <td><a href="https://x.com/lennysan/status/2035140818361884890" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>103</td>
+  <td><strong>Swyx</strong><br><a href="https://x.com/swyx" target="_blank">@swyx</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">lol lmao, even [re: OpenAI superapp news]</td>
+  <td data-sort="39">39</td>
+  <td data-sort="1">1</td>
+  <td data-sort="11914">11.9K</td>
+  <td data-sort="7">7</td>
+  <td></td>
+  <td><a href="https://x.com/swyx/status/2034833969204928781" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>104</td>
+  <td><strong>Alex Albert</strong><br><a href="https://x.com/alexalbert__" target="_blank">@alexalbert__</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Link to signup: anthropic.com [webinar: Claude for Excel and PowerPoint]</td>
+  <td data-sort="93">93</td>
+  <td data-sort="4">4</td>
+  <td data-sort="11857">11.9K</td>
+  <td data-sort="63">63</td>
+  <td></td>
+  <td><a href="https://x.com/alexalbert__/status/2034276253994508453" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>105</td>
+  <td><strong>Peter G. Yang</strong><br><a href="https://x.com/petergyang" target="_blank">@petergyang</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">I asked AI how this will all play out and to give me the optimistic and pessimistic scenario for white collar work. Good news - it thinks employment will recover in 2035 😅</td>
+  <td data-sort="39">39</td>
+  <td data-sort="6">6</td>
+  <td data-sort="10856">10.9K</td>
+  <td data-sort="35">35</td>
+  <td></td>
+  <td><a href="https://x.com/petergyang/status/2033207549785477205" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>106</td>
+  <td><strong>Swyx</strong><br><a href="https://x.com/swyx" target="_blank">@swyx</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">this talk was 2.5 years ago i might never top my 2023 record in terms of prediction value per item of what i wrote/spoke about. insane run.</td>
+  <td data-sort="72">72</td>
+  <td data-sort="3">3</td>
+  <td data-sort="10226">10.2K</td>
+  <td data-sort="20">20</td>
+  <td></td>
+  <td><a href="https://x.com/swyx/status/2034893748916953450" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>107</td>
+  <td><strong>Lenny Rachitsky</strong><br><a href="https://x.com/lennysan" target="_blank">@lennysan</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">I'm hosting two meetups next month, one in SF and one in NYC. The theme is &quot;Parents in Product,&quot; and I'm teaming up with my genius wife @TheRialMichelle to celebrate the launch of her children's book,…</td>
+  <td data-sort="83">83</td>
+  <td data-sort="2">2</td>
+  <td data-sort="9415">9.4K</td>
+  <td data-sort="19">19</td>
+  <td></td>
+  <td><a href="https://x.com/lennysan/status/2035481543603585137" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>108</td>
+  <td><strong>Aravind Srinivas</strong><br><a href="https://x.com/AravSrinivas" target="_blank">@AravSrinivas</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">All this with native ad blocking, background video plays, makes it an iOS browser that's unmatched by any right now.</td>
+  <td data-sort="87">87</td>
+  <td data-sort="3">3</td>
+  <td data-sort="9354">9.4K</td>
+  <td data-sort="2">2</td>
+  <td></td>
+  <td><a href="https://x.com/AravSrinivas/status/2034335471254577367" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>109</td>
+  <td><strong>Peter G. Yang</strong><br><a href="https://x.com/petergyang" target="_blank">@petergyang</a></td>
+  <td>2026-03-15</td>
+  <td class="text-cell">People are like I have this repo with 100+ skills (!) Ok but how about just sharing 5 that are good?</td>
+  <td data-sort="59">59</td>
+  <td data-sort="2">2</td>
+  <td data-sort="8792">8.8K</td>
+  <td data-sort="6">6</td>
+  <td></td>
+  <td><a href="https://x.com/petergyang/status/2033223457539080465" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>110</td>
+  <td><strong>Josh Woodward</strong><br><a href="https://x.com/joshwoodward" target="_blank">@joshwoodward</a></td>
+  <td>2026-03-19</td>
+  <td class="text-cell">Let's go Matt! 🚀 [re: @multiply_ads $9.5M raise]</td>
+  <td data-sort="45">45</td>
+  <td data-sort="1">1</td>
+  <td data-sort="7396">7.4K</td>
+  <td data-sort="7">7</td>
+  <td></td>
+  <td><a href="https://x.com/joshwoodward/status/2034501260536394003" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>111</td>
+  <td><strong>Matt Turck</strong><br><a href="https://x.com/mattturck" target="_blank">@mattturck</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">LinkedIn launched in 2003 YouTube launched in 2005 Twitter/X launched in 2006 (Facebook 2004, Insta 2010, Snap 2011 etc) Network effects create massive long term staying power. Unclear yet if the AI e…</td>
+  <td data-sort="42">42</td>
+  <td data-sort="3">3</td>
+  <td data-sort="6931">6.9K</td>
+  <td data-sort="10">10</td>
+  <td></td>
+  <td><a href="https://x.com/mattturck/status/2035458987940880466" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>112</td>
+  <td><strong>Riley Brown</strong><br><a href="https://x.com/rileybrown" target="_blank">@rileybrown</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">For better or for worse… It will never die. Streaming will get 100x bigger</td>
+  <td data-sort="25">25</td>
+  <td data-sort="0">0</td>
+  <td data-sort="6371">6.4K</td>
+  <td data-sort="2">2</td>
+  <td></td>
+  <td><a href="https://x.com/rileybrown/status/2035407285686800614" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>113</td>
+  <td><strong>Peter G. Yang</strong><br><a href="https://x.com/petergyang" target="_blank">@petergyang</a></td>
+  <td>2026-03-16</td>
+  <td class="text-cell">Watch the full episode now: youtu.be/RBqT2PHWdBg [re: CPO @tryramp AI-native company playbook]</td>
+  <td data-sort="8">8</td>
+  <td data-sort="0">0</td>
+  <td data-sort="6308">6.3K</td>
+  <td data-sort="15">15</td>
+  <td></td>
+  <td><a href="https://x.com/petergyang/status/2033336502827266421" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>114</td>
+  <td><strong>Swyx</strong><br><a href="https://x.com/swyx" target="_blank">@swyx</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">posting poll to quantify - Should Codex add attribution to itself in your commits, like Claude does?</td>
+  <td data-sort="24">24</td>
+  <td data-sort="4">4</td>
+  <td data-sort="5961">6.0K</td>
+  <td data-sort="2">2</td>
+  <td></td>
+  <td><a href="https://x.com/swyx/status/2035441058759536953" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>115</td>
+  <td><strong>Zara Zhang</strong><br><a href="https://x.com/zarazhangrui" target="_blank">@zarazhangrui</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">We need to touch grass and read books</td>
+  <td data-sort="40">40</td>
+  <td data-sort="2">2</td>
+  <td data-sort="4034">4.0K</td>
+  <td data-sort="2">2</td>
+  <td></td>
+  <td><a href="https://x.com/zarazhangrui/status/2035555143215886841" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>116</td>
+  <td><strong>Julie Zhuo</strong><br><a href="https://x.com/joulee" target="_blank">@joulee</a></td>
+  <td>2026-03-16</td>
+  <td class="text-cell">Mallard ducks can see about 100 million more color combinations than humans can. Masters of a craft have a version of that advantage, too: they perceive distinctions the rest of us can't yet see. A 10…</td>
+  <td data-sort="32">32</td>
+  <td data-sort="1">1</td>
+  <td data-sort="3882">3.9K</td>
+  <td data-sort="11">11</td>
+  <td></td>
+  <td><a href="https://x.com/joulee/status/2033631827936874994" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>117</td>
+  <td><strong>Lulu Meservey</strong><br><a href="https://x.com/lulumeservey" target="_blank">@lulumeservey</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">Also: bad idea to take potshots at people armed with irrepressible mirth Ramp will absolutely make lemonade now</td>
+  <td data-sort="47">47</td>
+  <td data-sort="4">4</td>
+  <td data-sort="3372">3.4K</td>
+  <td data-sort="9">9</td>
+  <td></td>
+  <td><a href="https://x.com/lulumeservey/status/2035580787219722544" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>118</td>
+  <td><strong>Swyx</strong><br><a href="https://x.com/swyx" target="_blank">@swyx</a></td>
+  <td>2026-03-20</td>
+  <td class="text-cell">youtube.com The 1,000x AI Engineer: Swyx</td>
+  <td data-sort="10">10</td>
+  <td data-sort="1">1</td>
+  <td data-sort="3042">3.0K</td>
+  <td data-sort="1">1</td>
+  <td></td>
+  <td><a href="https://x.com/swyx/status/2035018239953313999" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>119</td>
+  <td><strong>Julie Zhuo</strong><br><a href="https://x.com/joulee" target="_blank">@joulee</a></td>
+  <td>2026-03-18</td>
+  <td class="text-cell">Here's an analytical detective story for you: a product has 5M MAU and 80% DAU / MAU. Is it healthy? Most people, as well as your LLM, would say: wow, strong product! Now add one more fact: Average da…</td>
+  <td data-sort="10">10</td>
+  <td data-sort="1">1</td>
+  <td data-sort="1821">1.8K</td>
+  <td data-sort="5">5</td>
+  <td></td>
+  <td><a href="https://x.com/joulee/status/2034313447111020986" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>120</td>
+  <td><strong>Nan Yu</strong><br><a href="https://x.com/thenanyu" target="_blank">@thenanyu</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">[Quote Ethan Mollick on AI models learning 'taste']</td>
+  <td data-sort="1">1</td>
+  <td data-sort="0">0</td>
+  <td data-sort="573">573</td>
+  <td data-sort="0">0</td>
+  <td></td>
+  <td><a href="https://x.com/thenanyu/status/2035562680623272312" target="_blank">🔗</a></td>
+</tr>
+<tr>
+  <td>121</td>
+  <td><strong>Nan Yu</strong><br><a href="https://x.com/thenanyu" target="_blank">@thenanyu</a></td>
+  <td>2026-03-22</td>
+  <td class="text-cell">🤔 [Quote Ethan Mollick on Civ V and problem-solving]</td>
+  <td data-sort="0">0</td>
+  <td data-sort="0">0</td>
+  <td data-sort="569">569</td>
+  <td data-sort="0">0</td>
+  <td></td>
+  <td><a href="https://x.com/thenanyu/status/2035540228983648311" target="_blank">🔗</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<script>
+// Sort
+const table = document.getElementById('data-table');
+const headers = table.querySelectorAll('th');
+let sortCol = 6, sortAsc = false;
+
+headers.forEach(th => {
+  th.addEventListener('click', () => {
+    const col = +th.dataset.col;
+    const type = th.dataset.type;
+    if (col === sortCol) sortAsc = !sortAsc;
+    else { sortCol = col; sortAsc = type === 'text'; }
+    
+    headers.forEach(h => h.classList.remove('sorted'));
+    th.classList.add('sorted');
+    th.querySelector('.arrow').textContent = sortAsc ? '▲' : '▼';
+    
+    const tbody = table.querySelector('tbody');
+    const rows = [...tbody.querySelectorAll('tr')];
+    rows.sort((a, b) => {
+      let av, bv;
+      if (type === 'num') {
+        av = +(a.cells[col].dataset.sort || a.cells[col].textContent) || 0;
+        bv = +(b.cells[col].dataset.sort || b.cells[col].textContent) || 0;
+      } else {
+        av = a.cells[col].textContent.toLowerCase();
+        bv = b.cells[col].textContent.toLowerCase();
+      }
+      return sortAsc ? (av > bv ? 1 : -1) : (av < bv ? 1 : -1);
+    });
+    rows.forEach(r => tbody.appendChild(r));
+  });
+});
+
+// Search
+document.getElementById('search').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  table.querySelectorAll('tbody tr').forEach(tr => {
+    tr.classList.toggle('hidden', !tr.textContent.toLowerCase().includes(q));
+  });
+});
+</script>
+</body>
+</html>
